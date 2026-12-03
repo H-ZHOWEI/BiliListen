@@ -1,0 +1,18 @@
+{
+  "name": "哔哩听 BiliListen",
+  "description": "把 B 站收藏夹音乐当 MP3 听：扫码登录、多源歌词、歌词校准、离线下载与车机歌词显示。",
+  "version": "1.24",
+  "platforms": [
+    "mobile"
+  ],
+  "category": "影音娱乐",
+  "icon": "🎵",
+  "color": "#7C5CFC",
+  "tags": [
+    "音乐",
+    "B站",
+    "歌词"
+  ],
+  "homepage": "https://github.com/H-ZHOWEI/BiliListen",
+  "asset": "BiliListen-v1.24-release.apk"
+}
